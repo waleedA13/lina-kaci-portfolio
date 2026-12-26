@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lina Kaci, computer science at UC Berkeley</title>
+<meta name="description" content="Lina Kaci studies computer science at UC Berkeley and automates slow work. A portfolio you climb with a cat.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' shape-rendering='crispEdges'%3E%3Cpath fill='%23f0913a' d='M1 0h1v1h1v1h3V1h1V0h1v8H1z'/%3E%3Cpath fill='%231b2545' d='M2 4h1v2H2zM6 4h1v2H6zM4 6h1v1H4z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Jersey+25&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/toys.css">
+<link rel="stylesheet" href="toys/sheet-cleaner.css">
+<link rel="stylesheet" href="toys/yarn-map.css">
+<link rel="stylesheet" href="toys/grant-boxes.css">
+<link rel="stylesheet" href="toys/cat-flap.css">
+<link rel="stylesheet" href="toys/pivot-box.css">
+<link rel="stylesheet" href="toys/long-cat.css">
+<link rel="stylesheet" href="toys/scheme-cat.css">
+<link rel="stylesheet" href="toys/keyboard-cat.css">
+<link rel="stylesheet" href="toys/cat-cinema.css">
+<link rel="stylesheet" href="toys/skill-shelf.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="bar">
+  <div class="bar__in">
+    <a class="bar__name" href="#top">Lina Kaci</a>
+    <nav class="bar__links" aria-label="Sections">
+      <a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#school">School</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="bar__tools">
+      <button class="button tool-laser" id="laser" type="button" aria-pressed="false">Laser</button>
+      <button class="button" id="lights" type="button">Lights off</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="window" aria-label="Introduction">
+    <canvas class="window__view" aria-hidden="true"></canvas>
+    <div class="window__text">
+      <h1>Lina Kaci</h1>
+      <p class="window__lead">Computer science student at UC Berkeley. Lina automates slow work: at PG&amp;E, a three-hour spreadsheet job now takes one minute.</p>
+      <div class="window__actions">
+        <a class="button button--main" href="#work">See the work</a>
+        <a class="button" href="resume.html">Resume</a>
+        <button class="button" type="button" data-quick>Quick read</button>
+      </div>
+    </div>
+    <div class="window__cats"></div>
+    <div class="sill"><div class="sill__perch" data-perch="sill" data-says="I'm Lambda. Scroll down and I'll show you Lina's work."></div></div>
+  </section>
+
+  <div class="tree">
+    <section id="work" aria-labelledby="work-title">
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="pompom" data-says="Three hours of cleaning. I would have napped through it."></div><div class="perch perch--lower" data-perch data-furniture="hammock" data-says="I know maps. This is where the birds are."></div></div>
+        <div class="stop__body">
+          <h2 class="section-title" id="work-title">Work</h2>
+          <h3 class="entry__title">Pacific Gas and Electric Company</h3>
+          <p class="entry__meta"><span class="entry__role">Automation Intern</span>, Oakland. June to August 2026.</p>
+          <div class="task">
+            <div class="task__text">
+              <p>Lina built a JavaScript pipeline that validates, cleans and transforms Excel datasets of more than 1,500 rows. It detects errors, logs every correction and can reset the workbook.</p>
+              <p><strong>Processing time fell by 99%, from 3 hours to 1 minute.</strong></p>
+            </div>
+            <div class="toy" data-toy="sheet-cleaner"></div>
+          </div>
+          <div class="task">
+            <div class="task__text">
+              <p>A second pipeline, in TypeScript and Power Automate, turns Excel data into Google Earth KML files. It reads latitude and longitude and groups sites with <span class="nowrap">K-Nearest</span> Neighbors clustering.</p>
+              <p><strong>Coordinating sites went from 2 hours to 5 minutes,</strong> across 20+ locations and 5+ audits.</p>
+            </div>
+            <div class="toy" data-toy="yarn-map"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="cubby" data-says="If I fits, I sits. Same idea with grants."></div></div>
+        <div class="stop__body">
+          <h3 class="entry__title">Vallejo Project</h3>
+          <p class="entry__meta"><span class="entry__role">Data Analyst Intern</span>, Berkeley. September to December 2025.</p>
+          <div class="task">
+            <div class="task__text">
+              <p>Lina designed an AI-assisted workflow for finding grants. It uses prompt engineering to combine the organization's own data with federal grant databases, which made the application recommendations more relevant.</p>
+              <p><strong>It identified 10+ high-probability funding opportunities.</strong></p>
+            </div>
+            <div class="toy" data-toy="grant-boxes"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="hammock" data-says="No badge, no kitchen. I have tried."></div></div>
+        <div class="stop__body">
+          <h3 class="entry__title">Okta</h3>
+          <p class="entry__meta"><span class="entry__role">Cybersecurity and Operational Analyst Intern</span>, San Francisco. August 2024 to September 2025.</p>
+          <div class="task">
+            <div class="task__text">
+              <p>Lina designed and deployed an automated intake workflow for security audits. It generated 33+ audit tickets with no manual ticket creation. <strong>What took 15 minutes now takes almost none.</strong></p>
+              <p>Lina also processed and validated 1,000+ user access requests against security policy, within a 48 to 72 hour service-level agreement.</p>
+              <p>Data from 300+ Trust Center accounts went into executive reports that informed security investment priorities and customer account decisions.</p>
+            </div>
+            <div class="toy" data-toy="cat-flap"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="brace" data-says="Fourteen toys under the furniture. I can explain."></div></div>
+        <div class="stop__body">
+          <h3 class="entry__title">Genesys Works</h3>
+          <p class="entry__meta"><span class="entry__role">Young Professional</span>, San Francisco. June to August 2024.</p>
+          <div class="task">
+            <div class="task__text">
+              <p>Lina completed 100+ hours of training in business communication, public speaking, conflict resolution and workplace collaboration.</p>
+              <p>The work also covered advanced Excel: pivot tables, VLOOKUP and data visualization, written up as professional reports.</p>
+            </div>
+            <div class="toy" data-toy="pivot-box"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="pompom" data-says="That one is called Long. For now."></div></div>
+        <div class="stop__body">
+          <h2 class="section-title" id="projects-title">Projects</h2>
+          <h3 class="entry__title">URL shortener</h3>
+          <div class="task">
+            <div class="task__text">
+              <p>A web application in Python and Flask. It generates unique short codes, maps them to their addresses and redirects visitors.</p>
+              <p>The responsive HTML and CSS interface covers creating a link and copying it to the clipboard.</p>
+            </div>
+            <div class="toy" data-toy="long-cat"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="cubby" data-says="They named a whole keyword after me."></div></div>
+        <div class="stop__body">
+          <h3 class="entry__title">Scheme interpreter</h3>
+          <div class="task">
+            <div class="task__text">
+              <p>An interpreter for the Scheme language, written in Python, with recursive evaluation, lexical scoping, closures and an environment model.</p>
+              <p><strong>Tests cover 98% of the core language features.</strong></p>
+            </div>
+            <div class="toy" data-toy="scheme-cat"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="hammock" data-says="Keyboards are warm. That is all I know about them."></div></div>
+        <div class="stop__body">
+          <h3 class="entry__title">Computer-aided typing software</h3>
+          <div class="task">
+            <div class="task__text">
+              <p>A typing assistant in Python. Autocorrection uses dynamic programming, and autocomplete looks words up in a trie.</p>
+              <p><strong>It reduced word error rate by 15%.</strong></p>
+            </div>
+            <div class="toy" data-toy="keyboard-cat"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop">
+        <div class="lane"><div class="perch" data-perch data-furniture="brace" data-says="Shh. It's starting."></div></div>
+        <div class="stop__body">
+          <h3 class="entry__title">Okta security awareness film</h3>
+          <div class="task">
+            <div class="task__text">
+              <p>Lina is a student voice in an Okta film about why cybersecurity matters and the careers around it.</p>
+              <p>It was made for a premiere before 5,000+ industry professionals at Oktane 2025, Okta's global security conference.</p>
+            </div>
+            <div class="toy" data-toy="cat-cinema"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills" class="stop" aria-labelledby="skills-title">
+      <div class="lane"><div class="perch" data-perch data-furniture="pompom" data-says="Everything on these shelves is going on the floor."></div></div>
+      <div class="stop__body">
+        <h2 class="section-title" id="skills-title">Skills</h2>
+        <div class="skills" data-toy="skill-shelf">
+          <div class="shelf"><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>Scheme</li><li>Flask</li><li>HTML/CSS</li><li>C</li></ul></div>
+          <div class="shelf"><h3>Frameworks and tools</h3><ul><li>Power Automate</li><li>Office Scripts</li><li>Power BI</li><li>GitHub</li><li>Visual Studio Code</li><li>Zapier</li><li>VoiceFlow</li><li>Excel</li></ul></div>
+          <div class="shelf"><h3>Platforms</h3><ul><li>Microsoft 365</li><li>Google Workspace</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="school" class="stop" aria-labelledby="school-title">
+      <div class="lane"><div class="perch" data-perch data-furniture="cubby" data-says="Heavy books make a good bed."></div></div>
+      <div class="stop__body">
+        <h2 class="section-title" id="school-title">School</h2>
+        <div class="school">
+          <div class="task__text">
+            <h3 class="entry__title">University of California, Berkeley</h3>
+            <p><span class="entry__role">Bachelor of Arts in Computer Science</span>, expected 2029.</p>
+            <p>Computer Science Scholars, Association of Women in Electrical Engineering and Computer Science, Girls Who Code, and Genesys Works.</p>
+          </div>
+          <div class="books">
+            <ul aria-label="Relevant coursework">
+              <li class="book" style="--length:78%;--indent:6%;--cover:#a92f49">Physics</li>
+              <li class="book" style="--length:84%;--indent:2%;--cover:#2c6b4a">Statistics</li>
+              <li class="book" style="--length:80%;--indent:9%;--cover:#5f3f8f">Calculus I and II</li>
+              <li class="book" style="--length:92%;--indent:3%;--cover:#8a4a1c">Robotics: programming and control systems</li>
+              <li class="book" style="--length:88%;--indent:7%;--cover:#22537f">Foundations of Data Science</li>
+              <li class="book" style="--length:95%;--indent:1%;--cover:#8a2039">Data Structures and Algorithms</li>
+              <li class="book" style="--length:100%;--cover:#1b2545">Structure and Interpretation of Computer Programs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="stop" aria-labelledby="contact-title">
+      <div class="lane"><div class="perch" data-perch data-says="Bottom of the tree. Write to Lina, then pet me."></div></div>
+      <div class="stop__body">
+        <h2 class="section-title" id="contact-title">Contact</h2>
+        <a class="contact__mail" href="mailto:linakc.007@gmail.com">linakc.007@gmail.com</a>
+        <div class="contact__row">
+          <button class="button button--main" id="copy-mail" type="button" data-mail="linakc.007@gmail.com">Copy email</button>
+          <a class="button" href="resume.html">Resume</a>
+          <a class="button" href="https://www.linkedin.com/in/lina-kaci-059406316/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <p>Berkeley, California</p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="foot"></footer>
+
+<script src="js/ui.js"></script>
+<script src="js/lib/cats.js"></script>
+<script src="js/lib/scheme.js"></script>
+<script src="js/lib/typing.js"></script>
+<script src="js/lib/neighbors.js"></script>
+<script src="js/actor.js"></script>
+<script src="js/furniture.js"></script>
+<script src="js/window-scene.js"></script>
+<script src="js/climber.js"></script>
+<script src="js/preferences.js"></script>
+<script src="toys/sheet-cleaner.js"></script>
+<script src="toys/yarn-map.js"></script>
+<script src="toys/grant-boxes.js"></script>
+<script src="toys/cat-flap.js"></script>
+<script src="toys/pivot-box.js"></script>
+<script src="toys/long-cat.js"></script>
+<script src="toys/scheme-cat.js"></script>
+<script src="toys/keyboard-cat.js"></script>
+<script src="toys/cat-cinema.js"></script>
+<script src="toys/skill-shelf.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

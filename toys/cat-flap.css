@@ -1,0 +1,13 @@
+.flap { height: 8.5rem; margin-top: 0.75rem; background: linear-gradient(to top, var(--rope-shade) 1.125rem, var(--line) 1.125rem 1.3125rem, var(--wall-shade) 1.3125rem); }
+.flap .cat { position: absolute; left: 0; bottom: 0.5rem; z-index: 1; }
+.flap__door { position: absolute; right: 6%; bottom: 1.125rem; width: 8rem; max-width: 34%; height: 7.25rem; background: var(--carpet); border: var(--px) solid var(--line); border-bottom: 0; }
+.flap__door::before { content: ""; position: absolute; inset: auto 12% 0; height: 80%; background: #101834; border: var(--px) solid var(--line); border-bottom: 0; }
+.flap__hatch { position: absolute; inset: 24% 16% 0; background: #9fc9e6; border: var(--px) solid var(--line); transform-origin: top; transition: transform 0.18s steps(4); }
+.is-open .flap__hatch { transform: scaleY(0.12); }
+.flap__desk { display: grid; gap: 0.75rem 1.25rem; margin-bottom: 0.75rem; }
+@container (min-width: 26rem) { .flap__desk { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
+.flap__badge { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 0.75rem; align-content: start; margin: var(--px); padding: 0.625rem 0.75rem; min-height: 7.25rem; background: var(--paper-shade); box-shadow: var(--pixel-border); font-size: 1rem; }
+.flap__badge dt { color: var(--text-soft); } .flap__badge dd { min-width: 0; overflow-wrap: anywhere; margin: 0; font-weight: 700; }
+.flap__policy { list-style: decimal; padding-left: 1.25rem; font-size: var(--size-small); line-height: 1.45; }
+.flap__log { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); gap: 0 1rem; counter-reset: ticket; font-size: var(--size-small); }
+.flap__log li::before { counter-increment: ticket; content: "Ticket " counter(ticket) " "; font-weight: 700; }

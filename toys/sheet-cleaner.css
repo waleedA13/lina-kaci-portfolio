@@ -1,0 +1,10 @@
+.sheet { position: relative; overflow: auto hidden; font-variant-numeric: tabular-nums; }
+.sheet table { width: 100%; border-collapse: collapse; font-size: clamp(0.75rem, 0.45rem + 1.9cqi, 1rem); }
+.sheet th { text-align: left; font-weight: 700; background: var(--leaf); color: var(--paper); }
+.sheet :is(th, td) { padding: 0.4rem 0.4rem; border: 0.0625rem solid var(--text-soft); }
+.sheet td span { display: inline-block; white-space: pre; }
+.sheet .is-fixed { background: var(--gold); color: var(--on-gold); padding: 0 0.2rem; margin: 0 -0.2rem; }
+.sheet .cat { --px: var(--px-small); position: absolute; left: 0; top: 0; z-index: 2; }
+.sheet__controls { margin: 0.75rem 0; }
+.sheet__log { font-size: var(--size-small); line-height: 1.45; min-height: 6em; }
+.sheet__log ins { text-decoration: none; font-weight: 700; }

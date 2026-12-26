@@ -1,0 +1,9 @@
+.cinema { height: clamp(15rem, 62cqi, 21rem); margin-top: 0.75rem; background: #141b38; }
+.cinema__screen, .cinema__curtain { position: absolute; top: 6%; height: 62%; }
+.cinema__screen { left: 10%; width: 80%; display: grid; place-items: center; padding: 1rem; background: #f3efe0; color: #1b2545; text-align: center; font: 400 clamp(1.375rem, 6.2cqi, 2.5rem)/1 var(--font-display); text-wrap: balance; }
+.cinema__screen.is-count { font-size: clamp(4rem, 24cqi, 8rem); }
+.cinema__curtain { left: 8%; width: 42%; transform-origin: left; transition: transform 0.6s steps(10); background: repeating-linear-gradient(to right, #a92f49 0 0.75rem, #8a2039 0.75rem 1.125rem); border-bottom: var(--px) solid #fdb515; }
+.cinema__curtain + .cinema__curtain { left: 50%; transform-origin: right; }
+.is-open .cinema__curtain { transform: scaleX(0.1); }
+.cinema__seats { position: absolute; inset: auto 0 0; display: flex; justify-content: center; border-bottom: 0.75rem solid #7a2137; }
+.cinema__seats .cat { --px: clamp(0.125rem, 0.62cqi, 0.1875rem); margin: 0 -1%; }

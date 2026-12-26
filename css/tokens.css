@@ -1,0 +1,72 @@
+/* Design variables. Nothing here styles an element directly. */
+:root {
+  color-scheme: light;
+
+  /* one sprite pixel: every drawn thing on the page shares this grid */
+  --px: 0.1875rem;
+  --px-small: 0.125rem;
+
+  /* color */
+  --wall: #cfe0b8;
+  --wall-shade: #bdd1a3;
+  --text: #1b2545;
+  --text-soft: #3f4a6b;
+  --line: #1b2545;
+  --paper: #fdfef8;
+  --paper-shade: #e6ecda;
+  --carpet: #2f6ea5;
+  --carpet-shade: #22537f;
+  --rope: #d9ae74;
+  --rope-shade: #b98a4e;
+  --gold: #fdb515;
+  --on-gold: #1b2545;
+  --berry: #b42f4c;
+  --leaf: #2c7145;
+  --sky-text: #1b2545;
+
+  /* type */
+  --font-display: "Jersey 25", "Arial Narrow", sans-serif;
+  --font-body: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", Verdana, sans-serif;
+  --font-code: "Atkinson Hyperlegible Mono", ui-monospace, Menlo, monospace;
+  --size-small: 0.9375rem;
+  --size-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --size-lead: clamp(1.1875rem, 1.05rem + 0.65vw, 1.5rem);
+  --size-entry: clamp(2rem, 1.7rem + 1.4vw, 2.875rem);
+  --size-section: clamp(2.75rem, 2rem + 3.4vw, 5rem);
+  --size-name: clamp(4.5rem, 2.4rem + 10.5vw, 11rem);
+
+  /* space */
+  --gap-xs: 0.5rem;
+  --gap-s: 0.875rem;
+  --gap-m: 1.5rem;
+  --gap-l: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+  --gap-xl: clamp(3.5rem, 2.4rem + 5vw, 7rem);
+  --gutter: clamp(1rem, 4%, 3rem);
+  --page: 80rem;
+  --lane: 16rem;
+  --tap: 2.75rem;
+  --measure: 38rem;
+
+  /* a stepped pixel border: four shadows leave the corners notched */
+  --pixel-border:
+    0 calc(var(--px) * -1) var(--line), 0 var(--px) var(--line),
+    calc(var(--px) * -1) 0 var(--line), var(--px) 0 var(--line);
+}
+
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --wall: #232f55;
+  --wall-shade: #1c2647;
+  --text: #f2f4e6;
+  --text-soft: #c3cbe2;
+  --line: #0c1228;
+  --paper: #34426f;
+  --paper-shade: #2a365e;
+  --carpet: #3f86c2;
+  --carpet-shade: #2b618f;
+  --rope: #a98455;
+  --rope-shade: #7f6039;
+  --berry: #ff9db0;
+  --leaf: #a4e0b4;
+  --sky-text: #f2f4e6;
+}

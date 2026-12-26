@@ -1,0 +1,8 @@
+.typing__text { display: block; resize: vertical; line-height: 1.5; }
+.typing__ideas { min-height: 3.375rem; margin: 0.375rem 0; }
+.typing__board { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.4%; padding: 2.75rem 0.5rem 0.75rem; margin-bottom: 0.75rem; background: var(--paper-shade); }
+.typing__keys { display: flex; justify-content: center; gap: 1.2%; }
+.typing__keys span { width: 8.4%; aspect-ratio: 1; display: grid; place-items: center; background: var(--paper); border: 0.125rem solid var(--line); border-bottom-width: 0.375rem; min-width: 0; font: 400 min(4.4cqi, 1.5rem)/1 var(--font-display); }
+.typing__keys .typing__space { width: 48%; aspect-ratio: auto; height: 1.75rem; }
+.typing__keys .is-down { background: var(--gold); color: var(--on-gold); border-bottom-width: 0.125rem; margin-top: 0.25rem; }
+.typing__board .cat { --px: var(--px-small); position: absolute; right: 0.5rem; top: -0.875rem; z-index: 1; transition: left 0.09s linear, top 0.09s linear; }

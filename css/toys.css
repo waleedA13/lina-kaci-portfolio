@@ -1,0 +1,15 @@
+/* The frame every toy sits in. Each toy's own styles live beside its script. */
+.toy:empty { display: none; }
+.toy { container-type: inline-size; position: relative; margin: var(--px); background: var(--paper); box-shadow: var(--pixel-border); min-width: 0; }
+.toy__head { padding: 0.75rem 1rem 0; }
+.toy__title { font: 400 1.625rem/1 var(--font-display); }
+.toy__hint { font-size: var(--size-small); color: var(--text-soft); line-height: 1.4; margin-top: 0.25rem; }
+.toy__body { padding: 0.875rem 1rem 1rem; }
+.toy .button { max-width: calc(100% - var(--px) * 2); overflow-wrap: anywhere; }
+.toy__row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.toy__note { font-size: var(--size-small); line-height: 1.4; min-height: 2.8em; margin-top: 0.75rem; }
+.toy .button { background: var(--paper-shade); }
+.toy .button--main { background: var(--gold); }
+.toy .button[aria-pressed="true"] { background: var(--carpet-shade); }
+.toy .field { margin: var(--px); width: calc(100% - var(--px) * 2); }
+.toy__stage { position: relative; background: var(--wall-shade); border-block: var(--px) solid var(--line); overflow: hidden; }
